@@ -1,0 +1,14 @@
+# Environments and caches
+venv/
+.env
+config.env
+__pycache__/
+*.pyc
+
+# Data and vector stores
+commute_db/
+actiq_db/
+
+# OS/editor
+.DS_Store
+.ipynb_checkpoints/

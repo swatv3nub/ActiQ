@@ -1,0 +1,12 @@
+# Base dependencies for ActiQ
+fastapi
+uvicorn
+langchain
+openai
+llama-index
+faiss-cpu
+psycopg2-binary
+requests
+chromadb
+redis
+python-dotenv
