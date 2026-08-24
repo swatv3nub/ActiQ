@@ -1,1 +1,64 @@
-[]
+{
+  "employees": [
+    {
+      "employee_id": "emp_001",
+      "name": "Alex Sharma",
+      "email": "alex.sharma@example-mock.com",
+      "team": "Engineering",
+      "role": "Senior Software Engineer",
+      "office_location": "Bangalore",
+      "home_location": "Indiranagar, Bangalore",
+      "attendance_days": ["mon", "tue", "wed", "thu"]
+    },
+    {
+      "employee_id": "emp_002",
+      "name": "Priya Nair",
+      "email": "priya.nair@example-mock.com",
+      "team": "Engineering",
+      "role": "Backend Engineer",
+      "office_location": "Bangalore",
+      "home_location": "Whitefield, Bangalore",
+      "attendance_days": ["mon", "wed", "fri"]
+    },
+    {
+      "employee_id": "emp_003",
+      "name": "Rahul Verma",
+      "email": "rahul.verma@example-mock.com",
+      "team": "Engineering",
+      "role": "QA Engineer",
+      "office_location": "Bangalore",
+      "home_location": "HSR Layout, Bangalore",
+      "attendance_days": ["tue", "thu"]
+    },
+    {
+      "employee_id": "emp_004",
+      "name": "Sara Iyer",
+      "email": "sara.iyer@example-mock.com",
+      "team": "Design",
+      "role": "Product Designer",
+      "office_location": "Bangalore",
+      "home_location": "Koramangala, Bangalore",
+      "attendance_days": ["mon", "tue", "thu", "fri"]
+    },
+    {
+      "employee_id": "emp_005",
+      "name": "Dev Patel",
+      "email": "dev.patel@example-mock.com",
+      "team": "Design",
+      "role": "UX Researcher",
+      "office_location": "Bangalore",
+      "home_location": "Jayanagar, Bangalore",
+      "attendance_days": ["wed", "fri"]
+    },
+    {
+      "employee_id": "emp_006",
+      "name": "Meera Krishnan",
+      "email": "meera.krishnan@example-mock.com",
+      "team": "Product",
+      "role": "Product Manager",
+      "office_location": "Bangalore",
+      "home_location": "BTM Layout, Bangalore",
+      "attendance_days": ["mon", "tue", "wed", "thu", "fri"]
+    }
+  ]
+}

@@ -1,1 +1,76 @@
-[]
+{
+  "routes": [
+    {
+      "employee_id": "emp_001",
+      "office_location": "Bangalore",
+      "origin": "Indiranagar, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 35,
+      "peak_duration_minutes": 50
+    },
+    {
+      "employee_id": "emp_001",
+      "office_location": "Bangalore",
+      "origin": "Indiranagar, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "transit",
+      "typical_duration_minutes": 45,
+      "peak_duration_minutes": 55
+    },
+    {
+      "employee_id": "emp_002",
+      "office_location": "Bangalore",
+      "origin": "Whitefield, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 30,
+      "peak_duration_minutes": 55
+    },
+    {
+      "employee_id": "emp_002",
+      "office_location": "Bangalore",
+      "origin": "Whitefield, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "transit",
+      "typical_duration_minutes": 40,
+      "peak_duration_minutes": 60
+    },
+    {
+      "employee_id": "emp_003",
+      "office_location": "Bangalore",
+      "origin": "HSR Layout, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 40,
+      "peak_duration_minutes": 60
+    },
+    {
+      "employee_id": "emp_004",
+      "office_location": "Bangalore",
+      "origin": "Koramangala, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 38,
+      "peak_duration_minutes": 58
+    },
+    {
+      "employee_id": "emp_005",
+      "office_location": "Bangalore",
+      "origin": "Jayanagar, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 45,
+      "peak_duration_minutes": 65
+    },
+    {
+      "employee_id": "emp_006",
+      "office_location": "Bangalore",
+      "origin": "BTM Layout, Bangalore",
+      "destination": "Prestige Tech Park, Bangalore",
+      "travel_mode": "driving",
+      "typical_duration_minutes": 32,
+      "peak_duration_minutes": 52
+    }
+  ]
+}

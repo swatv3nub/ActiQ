@@ -1,0 +1,14 @@
+# Build context hygiene
+.venv/
+venv/
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.pyc
+*.db
+data/vectorstore/
+.env
+config.env
+docs/
+GUIDE/

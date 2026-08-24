@@ -1,0 +1,25 @@
+{
+  "_comment": "Weekday-keyed meeting templates. The DB seeder materializes these for the current date with unique ids. Times are office-local 24h.",
+  "meetings_by_weekday": {
+    "mon": [
+      {"title": "Sprint Kickoff", "start": "09:30", "end": "10:00", "location": "Meeting Room A / Zoom", "organizer_id": "emp_006", "attendee_ids": ["emp_001", "emp_002", "emp_003"]},
+      {"title": "Design Review: Onboarding Flow", "start": "11:00", "end": "12:00", "location": "Design Studio", "organizer_id": "emp_004", "attendee_ids": ["emp_001", "emp_004", "emp_005"]}
+    ],
+    "tue": [
+      {"title": "Backend Sync", "start": "10:00", "end": "10:45", "location": "Meeting Room B", "organizer_id": "emp_002", "attendee_ids": ["emp_001", "emp_002"]},
+      {"title": "QA Planning", "start": "14:00", "end": "15:00", "location": "Zoom", "organizer_id": "emp_003", "attendee_ids": ["emp_001", "emp_003"]}
+    ],
+    "wed": [
+      {"title": "All Hands", "start": "09:00", "end": "10:00", "location": "Auditorium", "organizer_id": "emp_006", "attendee_ids": ["emp_001", "emp_002", "emp_003", "emp_004", "emp_005", "emp_006"]},
+      {"title": "Product Roadmap Review", "start": "13:00", "end": "14:00", "location": "Meeting Room C", "organizer_id": "emp_006", "attendee_ids": ["emp_001", "emp_006"]}
+    ],
+    "thu": [
+      {"title": "Architecture Deep Dive", "start": "10:00", "end": "11:30", "location": "Meeting Room A", "organizer_id": "emp_001", "attendee_ids": ["emp_001", "emp_002", "emp_003"]},
+      {"title": "Design Critique", "start": "15:30", "end": "16:15", "location": "Design Studio", "organizer_id": "emp_004", "attendee_ids": ["emp_001", "emp_004"]}
+    ],
+    "fri": [
+      {"title": "Demo Friday", "start": "16:00", "end": "17:00", "location": "Auditorium", "organizer_id": "emp_006", "attendee_ids": ["emp_001", "emp_002", "emp_004", "emp_006"]},
+      {"title": "UX Research Readout", "start": "11:00", "end": "12:00", "location": "Meeting Room B", "organizer_id": "emp_005", "attendee_ids": ["emp_004", "emp_005", "emp_006"]}
+    ]
+  }
+}

@@ -1,13 +1,17 @@
 # Environments and caches
 venv/
+.venv/
 .env
 config.env
 __pycache__/
 *.pyc
+.pytest_cache/
 
-# Data and vector stores
+# Local databases and vector stores
+*.db
 commute_db/
 actiq_db/
+data/vectorstore/
 
 # OS/editor
 .DS_Store

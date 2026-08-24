@@ -1,1 +1,1 @@
-date,desk_id,user_id
+booking_id,date,desk_id,employee_id,start_time,end_time,status

@@ -1,0 +1,60 @@
+{
+  "desks": [
+    {
+      "desk_id": "D-101",
+      "office_location": "Bangalore",
+      "floor": "3",
+      "zone": "Engineering East",
+      "features": ["dual_monitor", "standing_desk"],
+      "near_team": "Engineering"
+    },
+    {
+      "desk_id": "D-102",
+      "office_location": "Bangalore",
+      "floor": "3",
+      "zone": "Engineering East",
+      "features": ["dual_monitor"],
+      "near_team": "Engineering"
+    },
+    {
+      "desk_id": "D-103",
+      "office_location": "Bangalore",
+      "floor": "3",
+      "zone": "Engineering West",
+      "features": ["single_monitor", "quiet_zone"],
+      "near_team": "Engineering"
+    },
+    {
+      "desk_id": "D-201",
+      "office_location": "Bangalore",
+      "floor": "2",
+      "zone": "Design Studio",
+      "features": ["large_display", "drawing_tablet"],
+      "near_team": "Design"
+    },
+    {
+      "desk_id": "D-202",
+      "office_location": "Bangalore",
+      "floor": "2",
+      "zone": "Design Studio",
+      "features": ["large_display"],
+      "near_team": "Design"
+    },
+    {
+      "desk_id": "D-301",
+      "office_location": "Bangalore",
+      "floor": "4",
+      "zone": "Product Hub",
+      "features": ["dual_monitor", "phone_booth_access"],
+      "near_team": "Product"
+    },
+    {
+      "desk_id": "D-302",
+      "office_location": "Bangalore",
+      "floor": "4",
+      "zone": "Product Hub",
+      "features": ["single_monitor"],
+      "near_team": "Product"
+    }
+  ]
+}
